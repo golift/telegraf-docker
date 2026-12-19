@@ -1,4 +1,4 @@
-FROM telegraf:1.41@sha256:ac787d975a93b4f0cb8d3d80ebe589286f3451496c86f1a744caa244f86ca203
+FROM telegraf:1.41@sha256:7dd1776ee762973340f6ef6f1aaaa07164e160795e59d5f6a5389edb9fed2f3b
 
 RUN apt update && apt install -y --no-install-recommends \
   sudo mtr-tiny lm-sensors smartmontools ipmitool nvme-cli && \
